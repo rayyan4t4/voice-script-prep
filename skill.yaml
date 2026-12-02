@@ -1,0 +1,5 @@
+name: voice_script_prep
+title: Voice Script Prep
+description: Prepare a narration script for TTS with a deterministic script that writes numbered chunk files under an engine profile, applies a persistent pronunciation dictionary, and logs every change.
+category: Media and creation
+include_in_prompt: false
